@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesh Donawad Portfolio</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="dp.ico" type="image/x-icon">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome (icons) -->
+    <script src="https://kit.fontawesome.com/4c3b6a9b9a.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- Floating Social Icons -->
+<div class="social-floating">
+    <a href="https://www.linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+    <a href="mailto:ganeshdonawad007@gmail.com"><i class="fas fa-envelope"></i></a>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <h2 class="logo">Ganesh</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="resume.pdf" download>Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-content reveal">
+        <img src="dp.ico" class="profile-img">
+        <h1>Hi, I'm <span>Ganesh Donawad</span></h1>
+        <h2 class="typing"></h2>
+        <p>AI & Data Science Enthusiast building intelligent systems & robotics.</p>
+
+        <a href="resume.pdf" class="btn" download>Download Resume</a>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section reveal">
+    <h2>About Me</h2>
+    <p>
+        Data Science student passionate about AI, robotics, and computer vision.
+        Winner of Robo Soccer competition and builder of intelligent systems.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section reveal">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>Machine Learning</span>
+        <span>Computer Vision</span>
+        <span>Data Analysis</span>
+        <span>SQL</span>
+        <span>Power BI</span>
+        <span>Robotics</span>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section reveal">
+    <h2>Projects</h2>
+
+    <div class="project-container">
+
+        <div class="card">
+            <h3>Object Detection System</h3>
+            <p>Real-time detection using YOLO & OpenCV.</p>
+            <a href="#" class="demo-btn">Live Demo</a>
+        </div>
+
+        <div class="card">
+            <h3>Malaria Detection AI</h3>
+            <p>CNN model for infected cell classification.</p>
+            <a href="#" class="demo-btn">Live Demo</a>
+        </div>
+
+        <div class="card">
+            <h3>Socio-Economic Dashboard</h3>
+            <p>Interactive analytics dashboard using Streamlit.</p>
+            <a href="#" class="demo-btn">Live Demo</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section reveal">
+    <h2>Contact</h2>
+    <p>📞 8867451190</p>
+    <p>📧 ganeshdonawad007@gmail.com</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Ganesh Donawad | Built with Passion</p>
+</footer>
+
+<!-- Typing Animation Script -->
+<script>
+const text = ["Data Scientist", "AI Engineer", "Robotics Innovator"];
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+(function type(){
+    if(count === text.length){
+        count = 0;
+    }
+    currentText = text[count];
+    letter = currentText.slice(0, ++index);
+
+    document.querySelector(".typing").textContent = letter;
+
+    if(letter.length === currentText.length){
+        count++;
+        index = 0;
+    }
+
+    setTimeout(type, 120);
+})();
+</script>
+
+<!-- Scroll Reveal -->
+<script>
+window.addEventListener("scroll", () => {
+    document.querySelectorAll(".reveal").forEach(el => {
+        const position = el.getBoundingClientRect().top;
+        const screen = window.innerHeight;
+        if(position < screen - 100){
+            el.classList.add("active");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
